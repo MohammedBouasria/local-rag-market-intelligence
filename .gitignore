@@ -1,0 +1,20 @@
+#Données privées
+data/
+chroma_db/
+evaluation/
+
+#Environnement python
+.venv/
+__pycache__/
+*.pyc
+
+#Secrets
+.env
+.env.*
+!.env.example
+
+#Fichiers macOS
+.DS_Store
+
+#Docs confidentiels
+INSTRUCTIONS.md
