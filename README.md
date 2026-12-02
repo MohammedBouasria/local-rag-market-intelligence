@@ -6,7 +6,7 @@ This project explores how to combine open-weight language models with semantic r
 
 The pipeline runs locally without requiring paid LLM APIs.
 
-# 1. Project Overview
+## 1. Project Overview
 
 Large Language Models can generate fluent responses but may produce unsupported or inaccurate statements when relevant information is missing.
 
@@ -24,7 +24,7 @@ This project implements a modular RAG pipeline designed to:
 
 The architecture is designed for local experimentation, evaluation, and further development.
 
-# 2. Technology Stack
+## 2. Technology Stack
 
 | Component | Technology | Purpose |
 |---|---|---|
@@ -39,7 +39,7 @@ The architecture is designed for local experimentation, evaluation, and further 
 
 The models are available through the open-weight model ecosystem and executed locally using Ollama.
 
-# 3. RAG Architecture
+## 3. RAG Architecture
 
 The pipeline follows these steps:
 
@@ -126,7 +126,7 @@ When no document passes the relevance filter, the system returns an explicit ins
 
 This avoids unnecessary model inference and reduces unsupported answers.
 
-# 5. Project Structure
+## 5. Project Structure
 
 
 local-rag-market-intelligence/
